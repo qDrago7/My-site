@@ -1,0 +1,62 @@
+h1 {
+    text-align: center;
+}
+
+#purple {
+    text-align: center;
+    color: #7f48ad;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-info {
+    padding-left: 100px;
+    max-width: 500px;
+}
+
+.main a {
+    color: #7f48ad;
+}
+
+#img {
+    width: 600px; 
+}
+
+#zakaz {
+    text-align: center;
+}
+
+.form {
+    text-align: center;
+    margin: 50px auto;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form input {
+    margin-bottom: 20px;
+    padding: 5px;
+    font-size: 20px;
+    border: 1px solid rgb(175,171,171);
+    border-radius: 5px;
+}
+
+.form button {
+    background-color: #8c50bd;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 20px;
+    border: #8c50bd;
+    color: white;
+}
+
+.form button:hover {
+    background-color: white;
+    color: #7f48ad;
+    border: #7f48ad 1px solid;
+}
